@@ -1,0 +1,15 @@
+DroidBridge bundles the following third-party libraries:
+
+libmtp 1.1.23
+  Copyright (C) 2005-2013 Linus Walleij and contributors
+  Licensed under the GNU Lesser General Public License, version 2.1.
+  Full text: LGPL-2.1-libmtp.txt
+
+libusb 1.0.30
+  Copyright (C) 2001-2024 Johannes Erdfelt and contributors
+  Licensed under the GNU Lesser General Public License, version 2.1.
+  Full text: LGPL-2.1-libusb.txt
+
+These libraries are statically linked into the application. If you distribute
+the application, you are responsible for complying with the LGPL requirements,
+including the relinking provisions.
